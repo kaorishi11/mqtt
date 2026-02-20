@@ -56,7 +56,7 @@ Conectado ao broker e inscrito no tópico 'senai/dev'
 
 ## Como testar o envio e recebimento de mensagens
 
-## Teste 1
+## Teste
 
 - Execute o programa.
 - Digite uma mensagem no terminal.
@@ -66,18 +66,6 @@ Conectado ao broker e inscrito no tópico 'senai/dev'
 
 Digite uma mensagem para enviar: Olá MQTT
 Mensagem recebida no tópico 'senai/dev': Olá MQTT
-
-## Teste 2 (mais de um computador ou terminal)
-
-Este é o teste mais interessante.
-
-- Abra dois terminais.
-- Execute o programa nos dois:
-
-python mqtt.py
-
-- Digite uma mensagem em um deles.
-- O outro terminal também receberá a mensagem.
 
 ---
 
@@ -107,3 +95,4 @@ Mensagem recebida no tópico 'senai/dev': Olá MQTT
 ## Sobre o MQTT
 
 MQTT (Message Queuing Telemetry Transport) é um protocolo leve de comunicação muito utilizado em aplicações de IoT (Internet das Coisas), permitindo a troca de mensagens entre dispositivos de forma rápida e eficiente.
+
