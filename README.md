@@ -1,24 +1,30 @@
 # Projeto MQTT com Python
 
-Este projeto demonstra a comunicação entre dispositivos utilizando o protocolo MQTT em Python.  
-Foram implementados dois programas:
+Este projeto demonstra como utilizar o protocolo MQTT em Python para enviar e receber mensagens em um tópico utilizando um broker público.
 
-- **Publisher** → responsável por enviar mensagens.
-- **Subscriber** → responsável por receber mensagens.
+O programa:
+- Conecta a um broker MQTT público.
+- Se inscreve em um tópico.
+- Permite enviar mensagens pelo terminal.
+- Recebe e exibe mensagens publicadas no mesmo tópico.
 
-A comunicação é feita através de um broker público.
+O broker utilizado é o público da HiveMQ.
 
 ---
 
-## Estrutura do Projeto
-atividade2/
- ├── publisher.py
- ├── subscriber.py
- └── README.md
+## Estrutura
+
+mqtt/
+│
+├── mqtt.py
+└── README.md
 
 ---
 
 ## Requisitos
+
+Antes de executar o projeto, você precisa ter instalado:
+
 - Python 3 instalado
 - Biblioteca paho-mqtt
 
@@ -38,22 +44,40 @@ pip3 install paho-mqtt
 
 ## Como executar
 
-### 1. Executar o Subscriber
 Abra o terminal na pasta do projeto e execute:
 
-python subscriber.py
+python mqtt.py
 
-Saída esperada:
-Inscrito no tópico 'senai/dev', aguardando mensagens...
+Se tudo estiver correto, aparecerá:
+
+Conectado ao broker e inscrito no tópico 'senai/dev'
 
 ---
 
-### 2. Executar o Publisher
-Em outro terminal, execute:
+## Como testar o envio e recebimento de mensagens
 
-python publisher.py
+## Teste 1
 
-Digite uma mensagem para enviar e ela aparecerá no subscriber.
+- Execute o programa.
+- Digite uma mensagem no terminal.
+- A mensagem será publicada no tópico e recebida pelo próprio programa.
+
+*Exemplo:*
+
+Digite uma mensagem para enviar: Olá MQTT
+Mensagem recebida no tópico 'senai/dev': Olá MQTT
+
+## Teste 2 (mais de um computador ou terminal)
+
+Este é o teste mais interessante.
+
+- Abra dois terminais.
+- Execute o programa nos dois:
+
+python mqtt.py
+
+- Digite uma mensagem em um deles.
+- O outro terminal também receberá a mensagem.
 
 ---
 
@@ -81,4 +105,5 @@ Mensagem recebida no tópico 'senai/dev': Olá MQTT
 ---
 
 ## Sobre o MQTT
+
 MQTT (Message Queuing Telemetry Transport) é um protocolo leve de comunicação muito utilizado em aplicações de IoT (Internet das Coisas), permitindo a troca de mensagens entre dispositivos de forma rápida e eficiente.
